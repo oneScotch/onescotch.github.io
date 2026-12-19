@@ -291,7 +291,7 @@ export const publications = [
     ] as AuthorEntry[],
     venue: "TPAMI 2025",
     year: 2025,
-    citations: 67,
+    citations: 68,
     type: "journal",
     description: "Scaling expressive human pose and shape estimation with large-scale training data and improved architectures.",
     image: "/attached_assets/paper_teasers/2025_smplestx.png",
